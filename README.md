@@ -1,5 +1,5 @@
 # Flowery-Mc-Mod-1.21.1
 Jarona
 read the controlz in the controlz zcreen
-to become omega you need 100 XP minimum
+to become omega you need 25 XP levels minimum
 config menu for own omega skin
